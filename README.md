@@ -1,5 +1,9 @@
 # I Am Legend — Information Systems Fundamentals
 
+![OpenCode](https://img.shields.io/badge/opencode-%23000000.svg?style=for-the-badge&logo=opencode&logoColor=ffffff) 
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+
 A 2D pixel-art survival game (320x180) inspired by the book *I Am Legend* by Richard Matheson.
 One continuous run of ~7.5 minutes: explore during the day, gather resources, kill sleeping vampires, reinforce the house at dusk, and survive the night siege until dawn.
 
